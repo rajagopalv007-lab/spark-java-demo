@@ -1,0 +1,28 @@
+[
+    {
+        "name": "Michael",
+        "age": 30,
+        "hobbies": [
+            "reading",
+            "hiking"
+        ]
+    },
+    {
+        "name": "Andy",
+        "age": 32,
+        "hobbies": [
+            "cycling",
+            "swimming",
+            "reading"
+        ]
+    },
+    {
+        "name": "Justin",
+        "age": 35,
+        "hobbies": [
+            "biking",
+            "running",
+            "swimming"
+        ]
+    }
+]

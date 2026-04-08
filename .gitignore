@@ -1,16 +1,24 @@
-# Compiled class file
+# Core
+target/
 *.class
 
-# Log file
+# Logs
 *.log
+derby.log
 
-# BlueJ files
-*.ctxt
+# Spark & Metastore
+spark-warehouse/
+spark-checkpoints/
+metastore_db/
+*.parquet/
+*.parquet
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# IDEs
+.vscode/
+.idea/
+*.iml
 
-# Package Files #
+# Package Files
 *.jar
 *.war
 *.nar
@@ -19,6 +27,6 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# virtual machine crash logs
 hs_err_pid*
 replay_pid*
